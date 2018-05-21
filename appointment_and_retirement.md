@@ -7,7 +7,8 @@
 1. Create @studentrobotics.org account (if they don't already have one).
 1. Add new account to trustees@ group/list.
 1. Add to Trustees hangout/create new hangout.
-1. Add to BitBucket Trustees team.
+1. Add to BitBucket Trustees team (if we are still using BB).
+1. Add to GitHub Trustees team.
 1. Add to ops-manual wiki homepage.
 1. Add to Mail Chimp account.
 
@@ -17,6 +18,7 @@
 1. Remove as a trustee on the Charity Commission webiste.
 1. Remove account from trustees@ group/list.
 1. Remove from Trustees hangout/retire old hangout.
-1. Remove from BitBucket Trustees team.
+1. Remove from BitBucket Trustees team (if we are still using BB).
+1. Remove from GitHub Trustees team.
 1. Remove from ops-manual wiki homepage.
 1. Remove from Mail Chimp account.
