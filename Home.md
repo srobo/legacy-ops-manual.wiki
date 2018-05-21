@@ -2,7 +2,7 @@
 
 This is the Student Robotics operations documentation managed by the trustees, fulfilling the requirement set out in section 2.1.3 of the Operations Manual.
 
-The trustees - Rich Barlow, Jimmy Thompson, Diane Dowling and David Massey - maintain this documentation and the [Operations Manual](https://bitbucket.org/srobo/ops-manual/downloads/ops-manual-latest.pdf). The Operations Manual defines how the organisation operates.
+The trustees - Rich Barlow, Jimmy Thompson, Diane Dowling and David Massey - maintain this documentation and the [Operations Manual](https://github.com/srobo/ops-manual/releases/latest). The Operations Manual defines how the organisation operates.
 
 ## Trustee Subordinate Roles
 
